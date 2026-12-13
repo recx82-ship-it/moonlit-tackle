@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonlit Tackle — a dusk-to-moonrise fishing game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="scene" width="1280" height="720"></canvas>
+
+  <header id="hud">
+    <div class="brand">🌙 MOONLIT TACKLE</div>
+    <div class="chips">
+      <span class="chip" id="chip-clock">🕕 17:00</span>
+      <span class="chip" id="chip-casts">🎣 Casts 12</span>
+      <span class="chip" id="chip-coins">🪙 40</span>
+      <span class="chip" id="chip-caught">🐟 Caught 0</span>
+      <span class="chip" id="chip-score">⭐ 0</span>
+    </div>
+    <div class="hudbtns">
+      <button id="btn-shop" title="Tackle shop (S)">🛒 Shop</button>
+      <button id="btn-journal" title="Catch journal (J)">📖 Journal</button>
+      <button id="btn-pause" title="Pause (P)">⏸</button>
+      <button id="btn-mute" title="Mute (M)">🔊</button>
+      <button id="btn-restart" title="Restart day (R)">↺</button>
+    </div>
+  </header>
+
+  <aside id="side">
+    <div id="prompt"></div>
+    <div id="meter-wrap">
+      <div id="meter-label">CAST POWER</div>
+      <div id="meter"><div id="meter-fill"></div><div id="meter-zone"></div><div id="meter-needle"></div></div>
+      <div id="meter-hint"></div>
+    </div>
+    <div id="tackle"></div>
+    <h3>🧺 Today's catch <span id="catch-count"></span></h3>
+    <ul id="catch-list"></ul>
+    <div id="goal"></div>
+    <div id="controls">
+      <b>Hold SPACE / mouse</b> charge &amp; release to cast ·
+      <b>← →</b> aim · <b>SPACE</b> hook on <b>!</b> ·
+      <b>Hold</b> to reel, <b>ease off</b> on surges ·
+      <b>S</b> shop · <b>J</b> journal · <b>P</b> pause · <b>M</b> mute
+    </div>
+  </aside>
+
+  <div id="overlay"></div>
+  <div id="toast"></div>
+</div>
+<script src="src/data.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
